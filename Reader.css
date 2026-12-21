@@ -1,0 +1,73 @@
+/* Shared by Manuscripta support and privacy. */
+:root {
+    color-scheme: light dark;
+    --paper: #fffefb;
+    --ink: #172f2c;
+    --muted: #526360;
+    --accent: #185e51;
+    --tint: #eaf3ef;
+    --rule: #cddbd6;
+    --brass: #865621;
+    --note: #fbf2df;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --paper: #132120;
+        --ink: #f3f1e9;
+        --muted: #bccbc5;
+        --accent: #96dfc5;
+        --tint: #203d37;
+        --rule: #43615a;
+        --brass: #f3c881;
+        --note: #382f22;
+    }
+}
+* { box-sizing: border-box }
+body {
+    background: var(--paper); color: var(--ink);
+    margin: auto; max-width: 64rem; padding: 0 clamp(1.15rem, 5vw, 3.25rem);
+    font: 1.075rem/1.63 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+}
+#contact a { overflow-wrap: anywhere }
+header, footer, nav {
+    display: flex; flex-wrap: wrap; align-items: center;
+    column-gap: 1.45rem; row-gap: .35rem;
+}
+header, footer { padding: 1.4rem 0; justify-content: space-between }
+header { border-bottom: 1px solid var(--rule) }
+footer { margin: 3.1rem 0 1.8rem; border-top: 1px solid var(--rule) }
+h1, h2, .brand { font-family: ui-serif, Georgia, serif; text-wrap: balance; line-height: 1.12; font-weight: 500 }
+.brand { font-size: 1.53rem; letter-spacing: -.025em; color: var(--accent) }
+.brand::before { content: ''; display: inline-block; vertical-align: .04em; margin-right: .55em;
+    width: .43em; height: .6em; border-inline: .09em solid var(--brass); transform: skew(-12deg) }
+h1 { margin: 0; font-size: clamp(2.35rem, 7vw, 4.25rem); letter-spacing: -.035em }
+h2 { font-size: 1.75rem; margin: 0 0 .75rem; letter-spacing: -.018em }
+a { color: var(--accent); text-underline-offset: .21em; text-decoration-thickness: .075em }
+a:focus-visible { outline: 3px solid var(--brass); outline-offset: 3px }
+a:hover { text-decoration-thickness: .145em }
+nav a, footer a { display: flex; align-items: center; min-height: 44px; font-size: 1rem }
+nav a[aria-current] { color: var(--ink); text-decoration: none; font-weight: 600 }
+.publisher { margin: 1.35rem 0 2.8rem; font-size: .95rem; background: var(--note); color: var(--brass);
+    padding: .68rem 1rem; border-radius: .55rem }
+.lead { font: 1.4rem/1.5 ui-serif, Georgia, serif; color: var(--muted); max-width: 34em; margin: .95rem 0 2.3rem }
+.contents { padding: .92rem 1.3rem; background: var(--tint); border-radius: .7rem; gap: 0 1.55rem }
+article { max-width: 43rem }
+p { margin: 0 0 .9rem }
+section { padding-top: 2rem; margin-top: 1.95rem; border-top: 1px solid var(--rule); scroll-margin-top: .5rem }
+section:first-child { margin-top: 0; border-top: 0 }
+section:target h2 { color: var(--accent) }
+strong { font-weight: 620 }
+@media print {
+    body { font-size: 11pt }
+    h1 { font-size: 24pt }
+    h2 { font-size: 16pt; break-after: avoid }
+    nav, footer { display: none }
+    section { padding-top: .8rem; margin-top: .8rem }
+    .publisher { margin: 1rem 0; border: 1px solid }
+}
+
+a.brand { text-decoration: none; color: var(--ink); min-width: 0; display: inline-flex; gap: .55em; align-items: center }
+a.brand::before { display: none }
+a.brand img { border-radius: 23%; width: 1.65em; height: auto; flex: none }
+a.brand:hover { color: var(--accent) }
