@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Manuscripta — The Bible and its manuscripts</title>
+  <meta name="description" content="Trace a Bible passage to surviving manuscripts, compare translations and explore the archaeology. An offline reader for iPhone, iPad and Mac from Strike Wings Games.">
+  <meta property="og:title" content="Manuscripta · Read the Bible. Trace its origins.">
+  <meta property="og:description" content="Explore John 1:1 in two manuscripts from The Walters Art Museum, then see the reader in action.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://strike-wings-games.github.io/manuscripta-app/">
+  <meta property="og:image" content="https://strike-wings-games.github.io/manuscripta-app/images/reader.jpg">
+  <meta property="og:image:alt" content="Greek lettering on Papyrus 47 with the transcription and a Dutch Bible in Manuscripta.">
+  <link rel="canonical" href="https://strike-wings-games.github.io/manuscripta-app/">
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="main.css">
+  <script defer src="reader.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="./" aria-label="Manuscripta home"><img src="images/icon.png" width="56" height="56" alt="">Manuscripta</a>
+  <nav aria-label="Main"><a href="#hands">Manuscripts</a><a href="#reader">Inside the app</a><a href="support/">Support</a></nav>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="intro">
+      <p class="label ruled">An offline Bible reader</p>
+      <h1 id="headline">Read the Bible.<br><em>Trace its origins.</em></h1>
+      <p class="lead">Read all 66 books, with the option to include the Apocrypha. Follow a verse back through translations and surviving manuscripts. Examine the ink for yourself.</p>
+      <div class="actions">
+        <a class="action" href="#hands">Explore John 1:1 <span aria-hidden="true">↓</span></a>
+        <a class="underline" href="#reader">See the app</a>
+      </div>
+      <p class="soon">Coming to iPhone, iPad and Mac</p>
+    </div>
+    <div class="assembly" aria-label="John 1 in Greek and English">
+      <div class="artifact">
+        <img src="images/walters-531.webp" width="1285" height="1800" fetchpriority="high" alt="The opening of John in a twelfth-century Greek Gospel manuscript, with a decorated square and margin notes.">
+      </div>
+      <div class="phone cover">
+        <img src="images/read.webp" width="726" height="1572" fetchpriority="high" alt="Manuscripta on iPhone, reading John 1 in the Berean Standard Bible in dark mode.">
+      </div>
+      <a class="folio" href="#hands"><span>John 1</span> W.531 · fol. 175r</a>
+    </div>
+  </section>
+  <section class="scope" aria-label="Inside the offline library">
+    <dl class="wrap">
+      <div><dt>Reading editions</dt><dd>200</dd></div>
+      <div><dt>Greek transcriptions</dt><dd>137</dd></div>
+      <div><dt>Manuscript views</dt><dd>1,736</dd></div>
+      <div><dt>Ancient objects</dt><dd>56</dd></div>
+    </dl>
+  </section>
+  <section id="hands" class="wrap hands" aria-labelledby="hands-title">
+    <div class="study">
+      <p class="label ruled">Explore a page</p>
+      <h2 id="hands-title">One verse.<br><em>Two manuscripts.</em></h2>
+      <blockquote>
+        <p>“In the beginning was the Word, and the Word was with God, and the Word was God.”</p>
+        <cite>John 1:1 · Berean Standard Bible</cite>
+      </blockquote>
+      <p>These two copies preserve the opening of John in different languages. The English is a separate translation. Select a page and look closely at its letters.</p>
+      <div class="picks" role="group" aria-label="Manuscript language" hidden>
+        <button type="button" aria-pressed="true" aria-controls="leaf" data-page="greek">Greek</button>
+        <button type="button" aria-pressed="false" aria-controls="leaf" data-page="geez">Geʽez</button>
+      </div>
+      <div class="caption" aria-live="polite" aria-atomic="true">
+        <p id="entry">Greek · 12th century</p>
+        <p id="shelfmark">W.531, fol. 175r · John 1:1–5</p>
+        <p>The Walters Art Museum, Baltimore</p>
+      </div>
+      <noscript><p>Open the <a href="images/walters-531.webp">Greek page</a> or the <a href="images/walters-836.webp">Geʽez page</a> at full size.</p></noscript>
+    </div>
+    <figure class="reader-window" id="leaf">
+      <div class="desk">
+        <div class="photo" role="group" aria-label="Manuscript page">
+          <img id="folio" src="images/walters-531.webp" width="1285" height="1800" draggable="false" alt="Greek Gospel folio W.531, 175r. A small illuminated panel sits above the first lines of John.">
+          <div class="lens" aria-hidden="true" hidden><img alt="" src="images/walters-531.webp" draggable="false"></div>
+        </div>
+      </div>
+      <figcaption class="viewer-tools">
+        <button type="button" class="glass" aria-pressed="false" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>
+          <span>Magnify</span>
+        </button>
+        <a id="open-page" href="images/walters-531.webp" target="_blank" rel="noopener">Full page <span aria-hidden="true">↗</span></a>
+      </figcaption>
+      <p class="tip" id="lens-tip" hidden>Move over the page, drag with a finger or use the arrow keys. Escape closes the lens.</p>
+    </figure>
+  </section>
+  <section class="feature" id="reader" aria-labelledby="reader-title">
+    <div class="wrap">
+      <div class="feature-text">
+        <div>
+          <p class="label ruled">Inside the app</p>
+          <h2 id="reader-title">What did the<br><em>scribe write?</em></h2>
+        </div>
+        <div>
+          <p>At Revelation 13:18, zoom in on the Greek numerals for 666. Papyrus 47 sits beside a transcription of this leaf and a Dutch Bible. The reading 616 survives in another copy, Papyrus 115.</p>
+          <p class="meta">Chester Beatty, Dublin · BP III f.7 · Third century</p>
+        </div>
+      </div>
+      <figure class="desktop">
+        <a class="open-image" href="images/papyrus.webp" data-zoom>
+          <img src="images/papyrus.webp" width="1780" height="1335" loading="lazy" alt="The Manuscripta Mac app showing a magnified view of Papyrus 47 beside the Greek transcription and Revelation 13:18 in OpenVertaling.">
+          <span class="zoom" aria-hidden="true">↗</span>
+        </a>
+        <figcaption>Read together · Mac <a href="#credits">Image and text credits</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="wrap tour" aria-labelledby="tour-title">
+    <div class="screens">
+      <h2 id="tour-title">Follow a reference.</h2>
+      <p>Tap a verse number and choose <strong>Trace this passage</strong>. See what survives, what is uncertain, and where you can examine the evidence yourself.</p>
+    </div>
+    <div class="gallery">
+      <figure>
+        <a class="open-image phone" href="images/trace.webp" data-zoom><img loading="lazy" src="images/trace.webp" width="820" height="1775" alt="The evidence panel for Revelation 13:18, with a page link to Papyrus 47 and its source record."></a>
+        <figcaption><h3>From verse to ink</h3><p>Check the date, holding institution and source. An approximate area is labelled so you know how closely the image has been checked.</p><a class="example" data-zoom href="images/aramaic.webp" data-description="The Targum Onkelos in Aramaic above Etheridge’s English translation of Genesis 1 on iPhone.">Compare Aramaic and English <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+      <figure>
+        <a class="open-image phone" href="images/mesha.webp" data-zoom><img loading="lazy" src="images/mesha.webp" width="820" height="1775" alt="Photograph of the Mesha Stele beside a short reading from the opening inscription and the related passage in 2 Kings."></a>
+        <figcaption><h3>On the stone</h3><p>In 2 Kings 3, meet Mesha, king of Moab. Read the opening of his inscription beside the Bible and see where his account differs.</p><a class="example" data-zoom href="images/dibon.webp" data-description="Dibon, where the Mesha Stele was found, on the reader’s offline map.">See the discovery site <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+      <figure>
+        <a class="open-image phone" href="images/tobit.webp" data-zoom><img loading="lazy" src="images/tobit.webp" width="820" height="1775" alt="Tobit 4:7 with references to the Dead Sea Scrolls fragments 4Q196 and 4Q200."></a>
+        <figcaption><h3>Read the Apocrypha</h3><p>Turn on 29 additional books across the library. At Tobit 4:7, follow references to Aramaic and Hebrew fragments from Cave 4 at Qumran.</p><a class="example" data-zoom href="images/canon.webp" data-description="In Explore, the Show apocryphal books switch sits above a list of reading traditions.">See the Apocrypha switch <span aria-hidden="true">↗</span></a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="comparison">
+    <div class="wrap two">
+      <figure>
+        <a class="open-image tablet" href="images/tablet.webp" data-zoom>
+          <img loading="lazy" src="images/tablet.webp" width="1380" height="1986" alt="The four-panel iPad view of John 1. Two Walters manuscripts appear together with English and printed Greek.">
+        </a>
+        <figcaption>John 1 · Four linked panels on iPad</figcaption>
+      </figure>
+      <div>
+        <p class="label ruled">The offline library</p>
+        <h2>Read <em>side by side.</em></h2>
+        <p>Set a manuscript beside a translation. Add a second manuscript or a printed edition. Move by passage through up to four panels on iPad and Mac, or two on iPhone.</p>
+        <p>Choose from 200 reading editions, including partial texts, plus study editions and 137 Greek manuscript transcriptions. At 2,028 places on 397 images, open the image and a linked reading together. Coverage varies by passage, language and tradition.</p>
+        <p>New archaeological finds will be added in free updates as sources and rights are verified.</p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap everyday">
+    <div>
+      <p class="label ruled">For daily reading</p>
+      <h2>Come back to <em>your place.</em></h2>
+      <p>Remember a different place in each Bible. Set a marker, highlight a passage or save your comparison. Get a short passage chosen at random on your device each day, or set a reading reminder.</p>
+      <p>Read, search and take notes offline from the first launch. No account, ads, subscription or tracking. The interface is in English.</p>
+      <div class="actions"><a href="support/" class="action">Reader support <span aria-hidden="true">↗</span></a><a class="example" data-zoom href="images/markers.webp" data-description="Separate markers in the Berean Bible and OpenVertaling, with a list of recent passages and the automatic resume control.">See reading markers <span aria-hidden="true">↗</span></a></div>
+    </div>
+    <a class="open-image phone" href="images/day.webp" data-zoom><img src="images/day.webp" loading="lazy" width="820" height="1775" alt="Text of the day in dark mode on iPhone with a short passage from John, a bookmark and a button to read the chapter."></a>
+  </section>
+  <div class="wrap">
+    <details id="credits">
+      <summary>Sources, photographs and licences</summary>
+      <div>
+        <p>These are screenshots of Manuscripta 1.0 in development. The website resizes and compresses the images, places some screens in device frames and offers a magnifier. All manuscript photographs retain their original content.</p>
+        <p><strong>John 1.</strong> The Walters Art Museum, Baltimore, <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W531/data/W.531/sap/W531_000357_sap.jpg">W.531, fol. 175r</a> and <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W836/data/W.836/sap/W836_000389_sap.jpg">W.836, fol. 194r</a>, <a href="https://manuscripts.thewalters.org/help.php">CC0</a>. The printed Greek on iPad is <a href="https://ebible.org/grc-tisch/copyright.htm">Tischendorf</a>, public domain.</p>
+        <p><strong>Revelation 13:18.</strong> <a href="https://viewer.cbl.ie/viewer/image/BP_III_f_7/1/LOG_0000/">Papyrus 47, BP III f.7</a>, © Chester Beatty Library, Dublin. The reader shows the leaf, a cropped detail and a separate approximate guide. <a href="https://chesterbeatty.ie/about/copyright-2/">Museum terms</a>. <a href="https://raw.githubusercontent.com/normansimonr/gntcollations/18bfd79b863cbdfe960079b053a13ac71d90fe84/raw_data/manuscripts/10047.xml">Greek transcription</a> © 2023 Institut für Neutestamentliche Textforschung via Norman Simon. First readings in source order, corrections separated, line breaks retained. Both are available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+        <p><strong>2 Kings 3.</strong> <a href="https://commons.wikimedia.org/wiki/File:Mesha_stele_%28Louvre%2C_AO_5066%29.jpg">Mesha Stele, Louvre AO 5066</a>, photograph by Tangopaso, public domain.</p>
+        <p><strong>Aramaic and English.</strong> The Targum Onkelos text is by <a href="https://he.wikisource.org/wiki/תרגום_אונקלוס">Hebrew Wikisource contributors</a> via Sefaria. The reader reflows the text. The Aramaic comparison screenshots and that text are available under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Etheridge’s English Targums and the Westminster Leningrad Codex are in the public domain.</p>
+        <p><strong>Maps and objects.</strong> Simplified Natural Earth map, public domain. Selected place data adapted from <a href="https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f">OpenBible.info</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Wikidata, CC0. The map shows an approximate site. The <a href="https://www.metmuseum.org/art/collection/search/246875">gold aureus of Nero</a> comes from The Metropolitan Museum of Art, New York, 99.35.142. Gift of Joseph H. Durkee, 1899. The Met Open Access, CC0.</p>
+        <p><strong>Parallel editions.</strong> <a href="https://ebible.org/engbsb/copr.htm">Berean Standard Bible</a>, BSB Publishing LLC, and <a href="https://ebible.org/eng-web/copyright.htm">World English Bible</a>, public domain. <a href="https://ebible.org/nldov/copr.htm">OpenVertaling</a>, CC0. The reader reflows excerpts and preserves source references.</p>
+      </div>
+    </details>
+  </div>
+</main>
+<footer class="wrap foot">
+  <a class="brand" href="#top"><img src="images/icon.png" alt="" width="44" height="44">Manuscripta</a>
+  <span>© 2026 Strike Wings Games</span>
+  <nav aria-label="Publisher"><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="#top">Back to top ↑</a></nav>
+</footer>
+<dialog id="viewer" aria-label="Enlarged app screenshot">
+  <form method="dialog"><button aria-label="Close image" autofocus>Close <span aria-hidden="true">×</span></button></form>
+  <img alt="">
+</dialog>
+</body>
+</html>
