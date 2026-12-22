@@ -225,3 +225,28 @@ body:has(dialog[open]){overflow:hidden}
 .everyday .actions{gap:.7rem 1.5rem}
 .everyday .action{margin:0}
 @media(max-width:610px){.gallery .example{justify-content:center}}
+
+/* The photograph is unmodified. At an aspect ratio of 1290:840,
+   display the area beginning at 225,410 on the 1800 × 2587 leaf.
+   The guide is a separate element in the registered coordinates. */
+.furnace{padding-block:clamp(4rem,8vw,8rem);border-bottom:1px solid var(--edge)}
+.furnace-lead{max-width:65rem;margin-bottom:clamp(2rem,4vw,3rem)}
+.furnace-lead p:last-child{margin-top:1.55rem;max-width:38em;color:var(--dim)}
+.furnace-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%;align-items:start}
+.furnace-frame{display:block;position:relative;overflow:hidden;aspect-ratio:1290/840;border-radius:.375rem;background:#3a281c;box-shadow:0 12px 25px -18px #241308a8}
+.furnace-frame img{position:absolute;width:139.534884%;max-width:none;height:auto;left:-17.44186%;top:-48.809524%}
+.furnace-area{position:absolute;left:7.906977%;top:36.547619%;width:72.015504%;height:26.428571%;border:2px dashed #ffe49a;border-radius:.3rem;filter:drop-shadow(0 1px 2px #1c130e);pointer-events:none}
+.furnace figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;margin-block:.95rem 1.15rem;gap:.45rem;color:var(--dim)}
+.furnace figure p,.furnace-tip{font-size:1rem;color:var(--dim)}
+.furnace-text{min-width:0}
+.furnace-text label{font-weight:550;color:var(--dim);font-size:.92rem}
+.furnace select{white-space:normal;overflow:hidden;text-overflow:ellipsis;margin-top:.65rem;min-height:48px;display:block;width:100%;padding:.8rem 2.45rem .8rem .8rem;border:1px solid #718a81;-webkit-appearance:none;appearance:none;background:linear-gradient(45deg,transparent 50%,var(--pine) 50%) right 1.35rem center/.375rem .375rem no-repeat,linear-gradient(135deg,var(--pine) 50%,transparent 50%) right 1rem center/.375rem .375rem no-repeat #fffdf6;color:var(--pine);font:inherit;font-weight:520;border-radius:.65rem;cursor:pointer}
+@media(forced-colors:active){.furnace select{appearance:auto}}
+.furnace select[hidden]{display:none}
+.furnace select:focus-visible{outline:3px solid #a85824;outline-offset:3px}
+.furnace blockquote{margin-top:1.75rem}
+.furnace blockquote p{font-size:clamp(1.38rem,2vw,1.9rem);line-height:1.5}
+.furnace cite{font-weight:600;color:var(--brass)}
+.furnace-tip{padding-top:1.2rem;border-top:1px solid var(--edge)}
+@media(max-width:50rem){.furnace-panels{grid-template-columns:minmax(0,1fr);gap:2rem}.furnace h2{font-size:clamp(2.4rem,8vw,4rem)}}
+@media print{.furnace [hidden]:is(blockquote){display:block!important}.furnace select,.furnace label,.furnace .zoom{display:none}}

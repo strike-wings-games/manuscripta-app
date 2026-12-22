@@ -128,3 +128,19 @@ for (const link of document.querySelectorAll('a[href="#credits"]')) {
   link.addEventListener('click', () => { $('#credits').open = true; });
 }
 showCredits();
+
+// The five quotations are supplied in the page for offline reading.
+// The menu only switches between the actual divisions of each edition.
+const editions = $('#daniel-editions');
+if (editions) {
+  const changeEdition = () => {
+    for (const quote of document.querySelectorAll('#daniel-words [data-edition]')) {
+      quote.hidden = quote.dataset.edition !== editions.value;
+    }
+  };
+  editions.hidden = false;
+  $('label[for="daniel-editions"]').hidden = false;
+  editions.addEventListener('change', changeEdition);
+  window.addEventListener('pageshow', changeEdition);
+  changeEdition();
+}
