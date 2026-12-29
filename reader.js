@@ -129,7 +129,7 @@ for (const link of document.querySelectorAll('a[href="#credits"]')) {
 }
 showCredits();
 
-// The five quotations are supplied in the page for offline reading.
+// The quotations are supplied in the page for offline reading.
 // The menu only switches between the actual divisions of each edition.
 const editions = $('#daniel-editions');
 if (editions) {
@@ -143,4 +143,66 @@ if (editions) {
   editions.addEventListener('change', changeEdition);
   window.addEventListener('pageshow', changeEdition);
   changeEdition();
+}
+
+// Both editions carry the same reviewed Open Scriptures word IDs. The order
+// differs between languages. Leave both passages readable without scripting.
+for (const passage of document.querySelectorAll('.passage[data-ref]')) {
+  const notes = passage.querySelectorAll('[data-note]');
+  const choices = passage.querySelectorAll('[data-word]');
+  function selectWord(id) {
+    for (const word of choices) {
+      word.setAttribute('aria-pressed', String(word.dataset.word === id));
+    }
+    for (const note of notes) note.hidden = note.dataset.note !== id;
+  }
+  // An inline phrase can continue across lines, including on narrow screens.
+  // The full phrase stays a single control with one accessible name.
+  for (const word of choices) {
+    const source = word.parentElement.classList.contains('original');
+    word.id = (source ? 'original-' : 'berean-') + word.dataset.word;
+    word.setAttribute('aria-describedby', (source ? 'berean-' : 'original-') + word.dataset.word);
+    word.setAttribute('role', 'button');
+    word.tabIndex = 0;
+    word.addEventListener('click', () => selectWord(word.dataset.word));
+    word.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        if (!event.repeat) word.click();
+      }
+    });
+  }
+  selectWord(passage.querySelector('.original .match').dataset.word);
+  passage.querySelector('.try-word').hidden = false;
+}
+
+const studyMenu = $('.study-nav .picks');
+if (studyMenu) {
+  const buttons = Array.from(studyMenu.querySelectorAll('button'));
+  function showPassage(selected) {
+    for (const button of buttons) {
+      const current = button === selected;
+      button.setAttribute('aria-pressed', String(current));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !current;
+    }
+  }
+  // The support guide links straight to either example.
+  function linkedPassage() {
+    return buttons.find(button => location.hash === '#' + button.getAttribute('aria-controls'));
+  }
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      showPassage(button);
+      if (linkedPassage()) history.replaceState(history.state, '', '#' + button.getAttribute('aria-controls'));
+    });
+  }
+  showPassage(linkedPassage() || studyMenu.querySelector('[aria-pressed="true"]'));
+  window.addEventListener('hashchange', () => {
+    const linked = linkedPassage();
+    if (linked) {
+      showPassage(linked);
+      studyMenu.scrollIntoView();
+    }
+  });
+  studyMenu.hidden = false;
 }
