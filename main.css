@@ -268,28 +268,39 @@ body:has(dialog[open]){overflow:hidden}
 .passage-intro p,.ask-copy p:not(.label){max-width:29em;color:var(--dim);text-wrap:pretty}
 .passage-intro p+p,.ask-copy p+p{margin-top:1rem}
 .passage-intro .reading-tip{border-inline-start:2px solid #bf9257;padding-inline-start:1rem;font-size:1rem}
-.parallel{padding:clamp(1.45rem,2.7vw,2.7rem);background:#fffdf7;border-radius:.5rem;box-shadow:0 12px 32px -15px #523d1d38,0 1px 3px #523d1d1c}
+.parallel{container-type:inline-size;padding:clamp(1.45rem,2.7vw,2.7rem);background:#fffdf7;border-radius:.5rem;box-shadow:0 12px 32px -15px #523d1d38,0 1px 3px #523d1d1c}
 .verse-label{font-size:.9rem;line-height:1.35;font-weight:600;gap:.3rem 1rem}
 .verse-label span{font-weight:550;color:var(--brass)}
+.direction{display:flex;align-items:center;gap:.4em;font-size:.81rem;font-weight:450;color:var(--dim)}
+.direction span{font-size:1.45em;line-height:1}
+@container (max-width:18rem){
+  .direction{order:1;width:100%;justify-content:center}
+}
 .original,.berean{font:400 clamp(1.45rem,2.12vw,2rem)/1.8 var(--serif);text-align:center;margin-top:.85rem;text-wrap:balance}
 .original{font-family:"Times New Roman","Arial Hebrew",serif;font-size:clamp(1.9rem,2.78vw,2.9rem);line-height:1.9;border-bottom:1px solid var(--edge);padding-bottom:1.2rem;margin-bottom:1.25rem}
 .parallel [data-word]{border-radius:.13em;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding-block:.16em}
 .parallel [role=button]{cursor:pointer;touch-action:manipulation;text-decoration:underline;text-decoration-color:#cdd3c8;text-decoration-thickness:1px;text-underline-offset:.2em}
-.original [role=button]{text-underline-offset:.35em}
+.original [data-word]{display:inline-grid;vertical-align:baseline;line-height:1.45;min-width:2.1rem;max-width:100%;padding:.08em .12em .14em;margin-block:.1em;text-decoration:none}
+.original small{font:500 .87rem/1.45 var(--sans);color:var(--dim);text-wrap:balance}
+.original [role=button] small{border-bottom:1px solid #cdd3c8}
+.original [aria-pressed=true] small{border-color:var(--brass);color:var(--ink)}
 .parallel [role=button]:hover{background:#ebe9dc}
-.parallel [aria-pressed=true],.parallel .match:not([role]){background:#f9e2b8;box-shadow:0 0 0 .06em #f9e2b8;text-decoration:underline;text-decoration-color:#905722;text-decoration-thickness:2px}
+.parallel [aria-pressed=true],.parallel .match:not([role]){background:#f9e2b8;box-shadow:0 0 0 .06em #f9e2b8}
+.berean [aria-pressed=true],.berean .match:not([role]){text-decoration:underline;text-decoration-color:var(--brass);text-decoration-thickness:2px}
 .parallel [role=button]:focus-visible{outline:3px solid #a85824;outline-offset:3px}
 .try-word{color:var(--dim);text-align:center;font-size:.86rem;margin-top:1.15rem}
 .meaning{border-top:1px solid var(--edge);padding-top:1rem;margin-top:1.25rem;line-height:1.55;font-size:1rem;min-height:5.8rem}
 .meaning bdi{font:1.55em/1.1 "Times New Roman","Arial Hebrew",serif;color:var(--brass)}
+.meaning strong{display:inline-block;font-weight:600;text-wrap:balance}
+.meaning .context{display:block;color:var(--dim);margin-top:.4rem;text-wrap:pretty}
 .meaning p:not([hidden])+p:not([hidden]){margin-top:.8rem}
 .verb-parts{margin:1.55rem 0;font-size:1rem}
 .verb-parts div{display:grid;grid-template-columns:4.7em 1fr;gap:.8em;align-items:baseline;padding:.55rem 0;border-top:1px solid #d6cebe}
 .verb-parts dt,.passage-intro [lang=grc],.greek-notes bdi{font:1.3em/1.35 "Times New Roman",serif;color:var(--brass)}
 .verb-parts dd{line-height:1.45}
 .original[lang=grc]{font-size:clamp(1.48rem,2.1vw,2rem);line-height:1.85}
-.original[lang=grc] [role=button]{text-underline-offset:.25em}
 #romans .parallel .match{display:block;width:fit-content;max-width:100%;margin-inline:auto;padding:0 .18em;line-height:1.55}
+#romans .original .match{display:grid;padding-block:.08em .14em}
 #romans .parallel .match[role=button]{min-height:1.55em}
 .greek-notes i{font:italic 1.05em var(--serif);color:var(--dim)}
 .greek-notes .entry{display:block;color:var(--dim);font-size:.87rem;margin-top:.5rem}
@@ -359,6 +370,7 @@ body:has(dialog[open]){overflow:hidden}
   .passage-intro p,.ask-copy p:not(.label){font-size:1rem}
   .verse-label{font-size:.83rem}
   .original{margin:.5rem 0 1rem;padding-bottom:.8rem}
+  .original small{font-size:.81rem}
   .berean{margin-top:.65rem}
   .meaning{font-size:.95rem;min-height:0}
   .study-links{gap:.15rem 1rem}
