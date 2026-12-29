@@ -145,8 +145,8 @@ if (editions) {
   changeEdition();
 }
 
-// Both editions carry the same reviewed Open Scriptures word IDs. The order
-// differs between languages. Leave both passages readable without scripting.
+// Each pair shares an Open Scriptures ID or a Berean Greek Sort ID.
+// The texts keep their own word order, even without scripting.
 for (const passage of document.querySelectorAll('.passage[data-ref]')) {
   const notes = passage.querySelectorAll('[data-note]');
   const choices = passage.querySelectorAll('[data-word]');
@@ -193,7 +193,7 @@ if (studyMenu) {
   for (const button of buttons) {
     button.addEventListener('click', () => {
       showPassage(button);
-      if (linkedPassage()) history.replaceState(history.state, '', '#' + button.getAttribute('aria-controls'));
+      history.replaceState(history.state, '', '#' + button.getAttribute('aria-controls'));
     });
   }
   showPassage(linkedPassage() || studyMenu.querySelector('[aria-pressed="true"]'));

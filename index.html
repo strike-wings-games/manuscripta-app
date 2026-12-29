@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Manuscripta — The Bible and its manuscripts</title>
-  <meta name="description" content="Explore manuscripts, compare Hebrew and Aramaic with Berean English, and ask questions with optional on-device AI. An offline Bible reader for iPhone, iPad and Mac.">
+  <meta name="description" content="Explore manuscripts, compare Hebrew, Aramaic and Greek with Berean English, and ask questions with on-device AI. An offline Bible reader for iPhone, iPad and Mac.">
   <meta property="og:title" content="Manuscripta · Read the Bible. Trace its origins.">
-  <meta property="og:description" content="See how five Hebrew words become fourteen in English. Try Word study and explore examples from Ask Manuscripta, with AI that runs only on your device.">
+  <meta property="og:description" content="See how one Greek verb becomes five English words in Romans 8:37. Try Word study and explore Ask Manuscripta, with AI that runs only on your device.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://strike-wings-games.github.io/manuscripta-app/">
   <meta property="og:image" content="https://strike-wings-games.github.io/manuscripta-app/images/reader.jpg">
@@ -17,8 +17,8 @@
   <link rel="canonical" href="https://strike-wings-games.github.io/manuscripta-app/">
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="apple-touch-icon" href="images/icon.png">
-  <link rel="stylesheet" href="main.css?v=b24795cee7">
-  <script defer src="reader.js?v=f530171cfb"></script>
+  <link rel="stylesheet" href="main.css?v=96a984bcde">
+  <script defer src="reader.js?v=4b811fe10e"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -34,7 +34,7 @@
       <p class="lead">Read all 66 books and explore the Apocrypha. Trace a verse to surviving manuscripts, study the original words or ask a question with optional on-device AI.</p>
       <div class="actions">
         <a class="action" href="#hands">Explore John 1:1 <span aria-hidden="true">↓</span></a>
-        <a class="underline" href="#word-study">Try Word study</a>
+        <a class="underline" href="#romans">Try Word study</a>
       </div>
       <p class="soon">Coming to iPhone, iPad and Mac</p>
     </div>
@@ -100,6 +100,7 @@
         <div class="picks" role="group" aria-label="Choose a language and verse for word study" hidden>
           <button type="button" aria-controls="psalm" aria-pressed="true">Hebrew <span>Psalm 119:105</span></button>
           <button type="button" aria-controls="tekel" aria-pressed="false">Aramaic <span>Daniel 5:27</span></button>
+          <button type="button" aria-controls="romans" aria-pressed="false">Greek <span>Romans 8:37</span></button>
         </div>
       </div>
       <article id="psalm" class="passage" aria-labelledby="psalm-title" data-ref="PSA.119.105">
@@ -142,6 +143,36 @@
             <p data-note="27Hpm"><bdi lang="arc-Hebr" dir="rtl">בְמֹֽאזַנְיָ֖א</bdi> includes the preposition “on”. English uses three words for the whole expression, “on the scales”.</p>
             <p data-note="27U2e"><bdi lang="arc-Hebr" dir="rtl">וְהִשְׁתְּכַ֥חַתְּ</bdi> links the weighing to its result. English carries “you have been” forward into “and found”.</p>
             <p data-note="27UaK"><bdi lang="arc-Hebr" dir="rtl">חַסִּֽיר</bdi> has the sense “wanting” here. The Berean translators chose “deficient” to close the sentence.</p>
+          </div>
+        </div>
+      </article>
+      <article id="romans" class="passage" aria-labelledby="romans-title" data-ref="ROM.8.37">
+        <div class="passage-intro">
+          <h3 id="romans-title">One Greek verb.<br> <em>Five English words.</em></h3>
+          <p>In Romans 8:37, the Berean Standard Bible says “we are more than conquerors”. Paul writes just one verb, <bdi lang="grc">ὑπερνικῶμεν</bdi>.</p>
+          <dl class="verb-parts">
+            <div><dt lang="grc">ὑπερ-</dt><dd>The prefix adds “more than”.</dd></div>
+            <div><dt lang="grc">νικάω</dt><dd>The verb means “to conquer”.</dd></div>
+            <div><dt lang="grc">-μεν</dt><dd>The ending tells us the subject is “we”.</dd></div>
+          </dl>
+          <p class="reading-tip">What about “us” at the end of the verse? Select it to see whether it has a word of its own.</p>
+        </div>
+        <div class="parallel">
+          <p class="verse-label">Tischendorf · Greek <span>9 words</span></p>
+          <p class="original" lang="grc" dir="ltr"><span data-word="gr-137067">ἀλλ’</span> <span data-word="gr-137068">ἐν</span> <span data-word="gr-137069">τούτοις</span> <span data-word="gr-137070">πᾶσιν</span> <span class="match" data-word="gr-137071">ὑπερνικῶμεν</span> <span data-word="gr-137072">διὰ</span> <span data-word="gr-137073">τοῦ</span> <span data-word="gr-137074">ἀγαπήσαντος</span> <span data-word="gr-137075">ἡμᾶς</span>.</p>
+          <p class="verse-label">Berean Standard Bible <span>15 words</span></p>
+          <p class="berean" lang="en"><span data-word="gr-137067">No</span>, <span data-word="gr-137068">in</span> <span data-word="gr-137070">all</span> <span data-word="gr-137069">these things</span> <span class="match" data-word="gr-137071">we are more than conquerors</span> <span data-word="gr-137072">through</span> <span data-word="gr-137073">Him who</span> <span data-word="gr-137074">loved</span> <span data-word="gr-137075">us</span>.</p>
+          <p class="try-word" hidden>Select any word or phrase to see its match.</p>
+          <div class="meaning greek-notes" aria-live="polite" aria-atomic="true">
+            <p data-note="gr-137067"><bdi lang="grc">ἀλλ’</bdi> (<i>all’</i>) marks a contrast. “No” answers the question in verse 35 about what can separate us from the love of Christ.<span class="entry">Headword <span lang="grc">ἀλλά</span> · G0235</span></p>
+            <p data-note="gr-137068"><bdi lang="grc">ἐν</bdi> (<i>en</i>) means “in”. Paul places the victory in the very troubles he has just named.<span class="entry">Headword <span lang="grc">ἐν</span> · G1722</span></p>
+            <p data-note="gr-137069"><bdi lang="grc">τούτοις</bdi> (<i>toutois</i>) points back to those troubles. English uses two words, “these things”, for this one pronoun.<span class="entry">Headword <span lang="grc">οὗτος</span> · G3778</span></p>
+            <p data-note="gr-137070"><bdi lang="grc">πᾶσιν</bdi> (<i>pasin</i>) means “all”. In Greek it follows “these things”. In English, “all” comes first.<span class="entry">Headword <span lang="grc">πᾶς</span> · G3956</span></p>
+            <p data-note="gr-137071"><bdi lang="grc">ὑπερνικῶμεν</bdi> (<i>hypernikōmen</i>) is a present-tense verb in the first person plural. It occurs only here in Tischendorf’s Greek New Testament.<span class="entry">Headword <span lang="grc">ὑπερνικάω</span> · G5245</span></p>
+            <p data-note="gr-137072"><bdi lang="grc">διὰ</bdi> (<i>dia</i>) means “through” here. The next words tell us through whom the victory comes.<span class="entry">Headword <span lang="grc">διά</span> · G1223</span></p>
+            <p data-note="gr-137073"><bdi lang="grc">τοῦ</bdi> (<i>tou</i>) is the article before the participle “having loved”. Together they give the sense “the one who loved”.<span class="entry">Headword <span lang="grc">ὁ</span> · G3588</span></p>
+            <p data-note="gr-137074"><bdi lang="grc">ἀγαπήσαντος</bdi> (<i>agapēsantos</i>) comes from the verb “to love”. With the preceding article, it gives us “Him who loved”.<span class="entry">Headword <span lang="grc">ἀγαπάω</span> · G0025</span></p>
+            <p data-note="gr-137075"><bdi lang="grc">ἡμᾶς</bdi> (<i>hēmas</i>) means “us”. Greek puts “we” in the verb but gives “us” its own pronoun.<span class="entry">Headword <span lang="grc">ἡμεῖς</span> · G2249</span></p>
           </div>
         </div>
       </article>
@@ -313,7 +344,8 @@
       <div>
         <p>These are screenshots of Manuscripta 1.0 in development. The website resizes and compresses the images, places some screens in device frames and offers a magnifier. All manuscript photographs retain their original content.</p>
         <p><strong>John 1.</strong> The Walters Art Museum, Baltimore, <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W531/data/W.531/sap/W531_000357_sap.jpg">W.531, fol. 175r</a> and <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W836/data/W.836/sap/W836_000389_sap.jpg">W.836, fol. 194r</a>, <a href="https://manuscripts.thewalters.org/help.php">CC0</a>. The printed Greek on iPad is <a href="https://ebible.org/grc-tisch/copyright.htm">Tischendorf</a>, public domain.</p>
-        <p><strong>Word study.</strong> Psalm 119:105 and Daniel 5:27 use the <a href="https://ebible.org/hebwlc/copyright.htm">Westminster Leningrad Codex</a> and the <a href="https://berean.bible/terms.htm">Berean Standard Bible translation tables</a>, BSB Publishing LLC, public domain. The Aramaic spellings in Latin letters come from the same tables. The verse displays preserve the wording and separate selectable groups. The Hebrew count treats the two words joined by a short stroke as separate words. A highlighted English phrase can include words supplied for clarity.</p>
+        <p><strong>Word study.</strong> Psalm 119:105 and Daniel 5:27 use the <a href="https://ebible.org/hebwlc/copyright.htm">Westminster Leningrad Codex</a>. Romans 8:37 uses <a href="https://ebible.org/grc-tisch/copr.htm">Tischendorf’s Greek New Testament</a>, public domain. The headwords and Strong’s numbers follow the Greek edition. See the <a href="https://biblehub.com/interlinear/romans/8-37.htm">interlinear reading</a> and <a href="https://biblehub.com/greek/5245.htm">Greek entry 5245</a>.</p>
+        <p>The English readings, phrase groups and transliterations use the <a href="https://berean.bible/terms.htm">Berean Standard Bible translation tables</a>, BSB Publishing LLC, public domain. The Hebrew count treats the two words joined by a short stroke as separate words. A highlighted English phrase can include words supplied for clarity.</p>
         <p>Word divisions and grammatical notes adapted from the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible Project</a>, edited by Daniel Owens and David Troidl. English glosses from Andi Wu’s <i>Cherith Glosses for the Hebrew Old Testament</i> © 2022 Cherith Analytics, via <a href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew Linguistic Datasets</a> © 2022–2024 Biblica, Inc. Both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The explanations are by Manuscripta.</p>
         <p><strong>Ask Manuscripta.</strong> The first example quotes Manuscripta’s notes on the <a href="https://www.deadseascrolls.org.il/explore-the-archive/manuscript/11Q5-1?locale=en_US">Great Psalms Scroll</a> (<a href="https://doi.org/10.31743/biban.13825">Biegas, Table 1</a>) and the <a href="https://www.metmuseum.org/art/collection/search/323171">lamp from Lachish</a>. Photograph from The Metropolitan Museum of Art, New York, 34.126.61. Gift of Harris D. and H. Dunscombe Colt, 1934. The Met Open Access, CC0. The lamp illustrates the imagery of the psalm.</p>
         <p>The Daniel example compares the Berean translation with the <a href="https://ebible.org/engDRA/copyright.htm">Douay-Rheims American Edition of 1899</a>, English College, Douai, via eBible.org, public domain. The model also received Wycliffe at 3:92 and Giguet at 3:90.</p>

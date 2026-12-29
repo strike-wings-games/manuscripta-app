@@ -257,7 +257,7 @@ body:has(dialog[open]){overflow:hidden}
 .study-nav,.study-links,.verse-label,.lamp{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.8rem 1.5rem}
 .study-nav{margin-bottom:2rem}
 .study-nav .label{margin:0;font-family:var(--sans);line-height:1.55}
-.study-nav .picks{margin:0;background:var(--paper)}
+.study-nav .picks{margin:0;background:var(--paper);display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .study-nav button{flex:1 1 auto;padding-block:.55rem}
 .study-nav button span{display:block;font-size:.84rem;font-weight:400;margin-top:.08rem}
 .passage,.ask{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:6%;align-items:center}
@@ -283,6 +283,18 @@ body:has(dialog[open]){overflow:hidden}
 .meaning{border-top:1px solid var(--edge);padding-top:1rem;margin-top:1.25rem;line-height:1.55;font-size:1rem;min-height:5.8rem}
 .meaning bdi{font:1.55em/1.1 "Times New Roman","Arial Hebrew",serif;color:var(--brass)}
 .meaning p:not([hidden])+p:not([hidden]){margin-top:.8rem}
+.verb-parts{margin:1.55rem 0;font-size:1rem}
+.verb-parts div{display:grid;grid-template-columns:4.7em 1fr;gap:.8em;align-items:baseline;padding:.55rem 0;border-top:1px solid #d6cebe}
+.verb-parts dt,.passage-intro [lang=grc],.greek-notes bdi{font:1.3em/1.35 "Times New Roman",serif;color:var(--brass)}
+.verb-parts dd{line-height:1.45}
+.original[lang=grc]{font-size:clamp(1.48rem,2.1vw,2rem);line-height:1.85}
+.original[lang=grc] [role=button]{text-underline-offset:.25em}
+#romans .parallel .match{display:block;width:fit-content;max-width:100%;margin-inline:auto;padding:0 .18em;line-height:1.55}
+#romans .parallel .match[role=button]{min-height:1.55em}
+.greek-notes i{font:italic 1.05em var(--serif);color:var(--dim)}
+.greek-notes .entry{display:block;color:var(--dim);font-size:.87rem;margin-top:.5rem}
+.greek-notes .entry span{font:1.25em "Times New Roman",serif;color:var(--ink)}
+.greek-notes{min-height:8.2rem}
 .study-links{font-size:.91rem;line-height:1.45;gap:.35rem 1.4rem;margin-top:1.5rem;color:var(--dim)}
 .study-links a{min-height:44px;display:inline-flex;align-items:center}
 /* Ask examples are transcripts. The website has no question input. */
@@ -324,6 +336,11 @@ body:has(dialog[open]){overflow:hidden}
   .berean{font-size:clamp(1.3rem,4.2vw,1.95rem);line-height:2}
   .study-nav{margin-bottom:1.6rem}
   .study-links{margin-top:1rem}
+  #romans{row-gap:1.2rem}
+  #romans .passage-intro{display:contents}
+  #romans .passage-intro h3{margin:0}
+  #romans .parallel{grid-row:3}
+  #romans .verb-parts,#romans .reading-tip{margin:0}
 }
 @media(max-width:610px){
   .word-study,.ask{padding-block:3.7rem}
@@ -331,7 +348,13 @@ body:has(dialog[open]){overflow:hidden}
   .mast nav{justify-content:space-between;width:100%;gap:0 .6rem}
   .mast nav a:not([href="#reader"]){display:inline-flex;border:0;padding:0;font-size:clamp(.76rem,3.37vw,.91rem)}
   .study-nav .picks{width:100%}
-  .study-nav .picks button{padding-inline:.6rem;font-size:.92rem}
+  .study-nav .picks button{padding-inline:.2rem;font-size:.92rem}
+  .study-nav button span{font-size:clamp(.69rem,3.15vw,.82rem)}
+  .verb-parts{margin:1rem 0}
+  .verb-parts div{font-size:.95rem;grid-template-columns:3.85em 1fr}
+  .verb-parts dt{font-size:1.18em}
+  .original[lang=grc]{font-size:1.38rem}
+  #romans .berean{font-size:clamp(1.06rem,5.3vw,1.3rem)}
   .passage-intro h3{font-size:clamp(2rem,8.78vw,3.4rem);margin-bottom:1.15rem}
   .passage-intro p,.ask-copy p:not(.label){font-size:1rem}
   .verse-label{font-size:.83rem}
@@ -341,6 +364,9 @@ body:has(dialog[open]){overflow:hidden}
   .study-links{gap:.15rem 1rem}
   .conversation{padding:1.4rem}
   .lamp a.open-image{width:min(100%,13rem)}
+}
+@media(max-width:19em){
+  .study-nav .picks{grid-template-columns:1fr}
 }
 @media print{
   .word-study,.parallel,.conversation{background:white;color:black;box-shadow:none}
