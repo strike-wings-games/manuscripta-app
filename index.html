@@ -17,8 +17,8 @@
   <link rel="canonical" href="https://strike-wings-games.github.io/manuscripta-app/">
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="apple-touch-icon" href="images/icon.png">
-  <link rel="stylesheet" href="main.css?v=95ae43f470">
-  <script defer src="reader.js?v=4b811fe10e"></script>
+  <link rel="stylesheet" href="main.css?v=31d1e1d4d4">
+  <script defer src="reader.js?v=a3bb8fae20"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -74,6 +74,7 @@
         <p id="shelfmark">W.531, fol. 175r · John 1:1–5</p>
         <p>The Walters Art Museum, Baltimore</p>
       </div>
+      <a class="example" href="#papyrus">Read a line of papyrus in English <span aria-hidden="true">↓</span></a>
       <noscript><p>Open the <a href="images/walters-531.webp">Greek page</a> or the <a href="images/walters-836.webp">Geʽez page</a> at full size.</p></noscript>
     </div>
     <figure class="reader-window" id="leaf">
@@ -93,6 +94,43 @@
       <p class="tip" id="lens-tip" hidden>Move over the page, drag with a finger or use the arrow keys. Escape closes the lens.</p>
     </figure>
   </section>
+  <section class="wrap papyrus" id="papyrus" aria-labelledby="papyrus-title">
+    <div class="papyrus-intro">
+      <p class="label ruled">Read together · Papyrus 46</p>
+      <h2 id="papyrus-title">A letter to the <em>Philippians.</em></h2>
+      <p>These Greek words survive on a third-century copy of Paul’s letter. Select a marked area or a line below to see the corresponding words in English.</p>
+    </div>
+    <figure>
+      <div class="papyrus-detail">
+        <div class="papyrus-sheet">
+          <img loading="lazy" src="images/p46-89v.jpg" width="1800" height="2553" alt="Detail of Papyrus 46. Two passages in Greek ink survive among the broken fibres of the page.">
+          <button type="button" class="line-guide" data-rect="375 924 572 80" aria-controls="p46-9" aria-expanded="false" aria-label="Line 9 in English" hidden><span>9</span></button>
+          <button type="button" class="line-guide" data-rect="491 1443 500 78" aria-controls="p46-17" aria-expanded="false" aria-label="Line 17 in English" hidden><span>17</span></button>
+        </div>
+      </div>
+      <figcaption>
+        <span>BP II f.89, verso · <a href="#credits">© Chester Beatty Library</a></span>
+        <a data-zoom href="images/p46-89v.jpg" data-description="Papyrus 46, Chester Beatty BP II f.89, verso. Philippians 4:2–12 in Greek.">Full page <span aria-hidden="true">↗</span></a>
+      </figcaption>
+    </figure>
+    <div class="line-readings">
+      <details name="p46" id="p46-9" data-phrase="join:phrase.line-apparent">
+        <summary><span>Line 9</span> <bdi lang="grc">γνωσθητω πασιν</bdi></summary>
+        <blockquote>
+          <p>Let your gentleness <mark>be apparent to all</mark>. The Lord is near.</p>
+          <cite>Philippians 4:5 · Berean Standard Bible</cite>
+        </blockquote>
+      </details>
+      <details name="p46" id="p46-17" data-phrase="join:phrase.line-true">
+        <summary><span>Line 17</span> <bdi lang="grc">οσα εστιν αληθη</bdi></summary>
+        <blockquote>
+          <p>Finally, brothers, <mark>whatever is true</mark>, whatever is honorable, whatever is right, whatever is pure, whatever is lovely, whatever is admirable—if anything is excellent or praiseworthy—think on these things.</p>
+          <cite>Philippians 4:8 · Berean Standard Bible</cite>
+        </blockquote>
+      </details>
+      <p>The outlines show approximate locations. The highlighted English words come from the Berean Standard Bible.</p>
+    </div>
+  </section>
   <section class="word-study" id="word-study" aria-labelledby="study-title">
     <div class="wrap">
       <div class="study-nav">
@@ -107,16 +145,16 @@
         <div class="passage-intro">
           <h3 id="psalm-title">Five Hebrew words.<br> <em>Fourteen in English.</em></h3>
           <p>Psalm 119:105 opens with the Hebrew word for “lamp”. The Berean translators put “Your word” first and add “is” so the sentence flows naturally in English.</p>
-          <p class="reading-tip">The short stroke joins the first two Hebrew words. Compare “to my foot” with the English line below.</p>
+          <p class="reading-tip">The short stroke joins the first two Hebrew words. Select “to my feet” to see how the Hebrew differs.</p>
         </div>
         <div class="parallel">
-          <p class="verse-label">Hebrew <small class="direction"><span aria-hidden="true">←</span> Read right to left</small> <span>5 words</span></p>
-          <p class="original" lang="hbo" dir="rtl"><span class="match" data-word="19Bqd">נֵר<small lang="en" dir="ltr">lamp</small></span>־<span data-word="19uNm">לְרַגְלִ֥י<small lang="en" dir="ltr">to my foot</small></span> <span data-word="198C9">דְבָרֶ֑ךָ<small lang="en" dir="ltr">your word</small></span> <span data-word="19pYR">וְ֝א֗וֹר<small lang="en" dir="ltr">and light</small></span> <span data-word="19RDh">לִנְתִיבָתִֽי<small lang="en" dir="ltr">to my path</small></span>׃</p>
+          <p class="verse-label">Hebrew <span>5 words</span></p>
+          <p class="original" lang="hbo" dir="rtl"><small class="direction" lang="en" dir="ltr" role="img" aria-label="Read right to left">←</small><span data-word="19Bqd">נֵר</span>־<span data-word="19uNm">לְרַגְלִ֥י</span> <span data-word="198C9">דְבָרֶ֑ךָ</span> <span data-word="19pYR">וְ֝א֗וֹר</span> <span data-word="19RDh">לִנְתִיבָתִֽי</span>׃</p>
           <p class="verse-label">Berean Standard Bible <span>14 words</span></p>
-          <p class="berean" lang="en"><span data-word="198C9">Your word</span> <span class="match" data-word="19Bqd">is a lamp</span> <span data-word="19uNm">to my feet</span><br>
+          <p class="berean" lang="en"><span data-word="198C9">Your word</span> <span data-word="19Bqd">is a lamp</span> <span data-word="19uNm">to my feet</span><br>
             <span data-word="19pYR">and a light</span> <span data-word="19RDh">to my path</span>.</p>
-          <p class="try-word" hidden>Select a word to see it in context.</p>
-          <div class="meaning" aria-live="polite" aria-atomic="true">
+          <p class="try-word" hidden>Select a word to show or hide its meaning. You can select more than one.</p>
+          <div class="meaning" aria-live="polite">
             <p data-note="19Bqd"><bdi lang="hbo" dir="rtl">נֵר</bdi> <strong>“lamp”</strong> <span class="context">English adds “is” and “a” to make the phrase “is a lamp”.</span></p>
             <p data-note="19uNm"><bdi lang="hbo" dir="rtl">לְרַגְלִ֥י</bdi> <strong>“to my foot”</strong> <span class="context">The Hebrew noun is singular. The Berean translators use the familiar English phrase “to my feet”.</span></p>
             <p data-note="198C9"><bdi lang="hbo" dir="rtl">דְבָרֶ֑ךָ</bdi> <strong>“your word”</strong> <span class="context">The ending means “your”. This word comes third in Hebrew and opens the English sentence.</span></p>
@@ -132,12 +170,12 @@
           <p class="reading-tip">Compare <i>tə·qêl</i> with <i>tə·qî·lə·tāh</i>. The verb echoes the sound of the word on the wall.</p>
         </div>
         <div class="parallel">
-          <p class="verse-label">Aramaic <small class="direction"><span aria-hidden="true">←</span> Read right to left</small> <span>5 words</span></p>
-          <p class="original" lang="arc-Hebr" dir="rtl"><span data-word="27T8G">תְּקֵ֑ל<small lang="en" dir="ltr">a shekel</small></span> <span class="match" data-word="27h69">תְּקִ֥ילְתָּה<small lang="en" dir="ltr">you have been weighed</small></span> <span data-word="27Hpm">בְמֹֽאזַנְיָ֖א<small lang="en" dir="ltr">on the scales</small></span> <span data-word="27U2e">וְהִשְׁתְּכַ֥חַתְּ<small lang="en" dir="ltr">and you were found</small></span> <span data-word="27UaK">חַסִּֽיר<small lang="en" dir="ltr">lacking</small></span>׃</p>
+          <p class="verse-label">Aramaic <span>5 words</span></p>
+          <p class="original" lang="arc-Hebr" dir="rtl"><small class="direction" lang="en" dir="ltr" role="img" aria-label="Read right to left">←</small><span data-word="27T8G">תְּקֵ֑ל</span> <span data-word="27h69">תְּקִ֥ילְתָּה</span> <span data-word="27Hpm">בְמֹֽאזַנְיָ֖א</span> <span data-word="27U2e">וְהִשְׁתְּכַ֥חַתְּ</span> <span data-word="27UaK">חַסִּֽיר</span>׃</p>
           <p class="verse-label">Berean Standard Bible <span>13 words</span></p>
-          <p class="berean" lang="en"><span data-word="27T8G">TEKEL</span> <span class="match" data-word="27h69">means that you have been weighed</span> <span data-word="27Hpm">on the scales</span> <span data-word="27U2e">and found</span> <span data-word="27UaK">deficient</span>.</p>
-          <p class="try-word" hidden>Select a word to see it in context.</p>
-          <div class="meaning" aria-live="polite" aria-atomic="true">
+          <p class="berean" lang="en"><span data-word="27T8G">TEKEL</span> <span data-word="27h69">means that you have been weighed</span> <span data-word="27Hpm">on the scales</span> <span data-word="27U2e">and found</span> <span data-word="27UaK">deficient</span>.</p>
+          <p class="try-word" hidden>Select a word to show or hide its meaning. You can select more than one.</p>
+          <div class="meaning" aria-live="polite">
             <p data-note="27T8G"><bdi lang="arc-Hebr" dir="rtl">תְּקֵ֑ל</bdi> <strong>“a shekel”</strong> <span class="context">A shekel was a unit of weight. The Berean text keeps the sound of the inscription, “TEKEL”, which Daniel echoes in the verb for weighing.</span></p>
             <p data-note="27h69"><bdi lang="arc-Hebr" dir="rtl">תְּקִ֥ילְתָּה</bdi> <strong>“you have been weighed”</strong> <span class="context">The app gives the short gloss “weighed”. The Berean translators add “means that” to introduce Daniel’s explanation.</span></p>
             <p data-note="27Hpm"><bdi lang="arc-Hebr" dir="rtl">בְמֹֽאזַנְיָ֖א</bdi> <strong>“on the scales”</strong> <span class="context">The first letter gives “on” and the ending gives “the”. The middle of the word names the scales.</span></p>
@@ -159,11 +197,11 @@
         </div>
         <div class="parallel">
           <p class="verse-label">Tischendorf · Greek <span>9 words</span></p>
-          <p class="original" lang="grc" dir="ltr"><span data-word="gr-137067">ἀλλ’<small lang="en" dir="ltr">but</small></span> <span data-word="gr-137068">ἐν<small lang="en" dir="ltr">in</small></span> <span data-word="gr-137069">τούτοις<small lang="en" dir="ltr">these things</small></span> <span data-word="gr-137070">πᾶσιν<small lang="en" dir="ltr">all</small></span> <span class="match" data-word="gr-137071">ὑπερνικῶμεν<small lang="en" dir="ltr">we more than conquer</small></span> <span data-word="gr-137072">διὰ<small lang="en" dir="ltr">through</small></span> <span data-word="gr-137073">τοῦ<small lang="en" dir="ltr">the</small></span> <span data-word="gr-137074">ἀγαπήσαντος<small lang="en" dir="ltr">having loved</small></span> <span data-word="gr-137075">ἡμᾶς<small lang="en" dir="ltr">us</small></span>.</p>
+          <p class="original" lang="grc" dir="ltr"><span data-word="gr-137067">ἀλλ’</span> <span data-word="gr-137068">ἐν</span> <span data-word="gr-137069">τούτοις</span> <span data-word="gr-137070">πᾶσιν</span> <span class="match" data-word="gr-137071">ὑπερνικῶμεν</span> <span data-word="gr-137072">διὰ</span> <span data-word="gr-137073">τοῦ</span> <span data-word="gr-137074">ἀγαπήσαντος</span> <span data-word="gr-137075">ἡμᾶς</span>.</p>
           <p class="verse-label">Berean Standard Bible <span>15 words</span></p>
           <p class="berean" lang="en"><span data-word="gr-137067">No</span>, <span data-word="gr-137068">in</span> <span data-word="gr-137070">all</span> <span data-word="gr-137069">these things</span> <span class="match" data-word="gr-137071">we are more than conquerors</span> <span data-word="gr-137072">through</span> <span data-word="gr-137073">Him who</span> <span data-word="gr-137074">loved</span> <span data-word="gr-137075">us</span>.</p>
-          <p class="try-word" hidden>Select a word to see it in context.</p>
-          <div class="meaning greek-notes" aria-live="polite" aria-atomic="true">
+          <p class="try-word" hidden>Select a word to show or hide its meaning. You can select more than one.</p>
+          <div class="meaning greek-notes" aria-live="polite">
             <p data-note="gr-137067"><bdi lang="grc">ἀλλ’</bdi> (<i>all’</i>) <strong>“but”</strong> <span class="context">The Berean translation opens with “No” to answer the question in verse 35 about separation from Christ’s love.</span><span class="entry">Headword <span lang="grc">ἀλλά</span> · G0235</span></p>
             <p data-note="gr-137068"><bdi lang="grc">ἐν</bdi> (<i>en</i>) <strong>“in”</strong> <span class="context">Paul places the victory in the very troubles he has just named.</span><span class="entry">Headword <span lang="grc">ἐν</span> · G1722</span></p>
             <p data-note="gr-137069"><bdi lang="grc">τούτοις</bdi> (<i>toutois</i>) <strong>“these things”</strong> <span class="context">This one Greek pronoun points back to the troubles Paul listed.</span><span class="entry">Headword <span lang="grc">οὗτος</span> · G3778</span></p>
@@ -344,9 +382,10 @@
       <div>
         <p>These are screenshots of Manuscripta 1.0 in development. The website resizes and compresses the images, places some screens in device frames and offers a magnifier. All manuscript photographs retain their original content.</p>
         <p><strong>John 1.</strong> The Walters Art Museum, Baltimore, <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W531/data/W.531/sap/W531_000357_sap.jpg">W.531, fol. 175r</a> and <a href="https://www.thedigitalwalters.org/Data/WaltersManuscripts/W836/data/W.836/sap/W836_000389_sap.jpg">W.836, fol. 194r</a>, <a href="https://manuscripts.thewalters.org/help.php">CC0</a>. The printed Greek on iPad is <a href="https://ebible.org/grc-tisch/copyright.htm">Tischendorf</a>, public domain.</p>
+        <p><strong>Philippians 4.</strong> <a href="https://viewer.cbl.ie/viewer/image/BP_II_f_89/2/LOG_0000/">Papyrus 46, BP II f.89, verso</a> © Chester Beatty Library, Dublin. The detail uses the same photograph as the full page, with two approximate outlines added by Manuscripta. <a href="https://raw.githubusercontent.com/normansimonr/gntcollations/18bfd79b863cbdfe960079b053a13ac71d90fe84/raw_data/manuscripts/10046.xml">Greek transcription</a> © 2023 Institut für Neutestamentliche Textforschung, NTVMR, via Norman Simon’s Greek New Testament Collations. Excerpts from lines 9 and 17 of 089v. Photograph and transcription available under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The English highlights show matching phrases in the Berean Standard Bible.</p>
         <p><strong>Word study.</strong> Psalm 119:105 and Daniel 5:27 use the <a href="https://ebible.org/hebwlc/copyright.htm">Westminster Leningrad Codex</a>. Romans 8:37 uses <a href="https://ebible.org/grc-tisch/copr.htm">Tischendorf’s Greek New Testament</a>, public domain. The headwords and Strong’s numbers follow the Greek edition. See the <a href="https://biblehub.com/interlinear/romans/8-37.htm">interlinear reading</a> and <a href="https://biblehub.com/greek/5245.htm">Greek entry 5245</a>.</p>
         <p>The English readings, phrase groups and transliterations use the <a href="https://berean.bible/terms.htm">Berean Standard Bible translation tables</a>, BSB Publishing LLC, public domain. The Hebrew count treats the two words joined by a short stroke as separate words. A highlighted English phrase can include words supplied for clarity.</p>
-        <p>Word divisions and grammatical notes adapted from the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible Project</a>, edited by Daniel Owens and David Troidl. The app’s quoted glosses come from Andi Wu’s <i>Cherith Glosses for the Hebrew Old Testament</i> © 2022 Cherith Analytics, via <a href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew Linguistic Datasets</a> © 2022–2024 Biblica, Inc. Both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Manuscripta supplies the short translations beneath each word and the explanations. Compare the interlinear readings of <a href="https://biblehub.com/interlinear/psalms/119-105.htm">Psalm 119:105</a> and <a href="https://biblehub.com/interlinear/daniel/5-27.htm">Daniel 5:27</a>.</p>
+        <p>Word divisions and grammatical notes adapted from the <a href="https://github.com/openscriptures/morphhb">Open Scriptures Hebrew Bible Project</a>, edited by Daniel Owens and David Troidl. The app’s quoted glosses come from Andi Wu’s <i>Cherith Glosses for the Hebrew Old Testament</i> © 2022 Cherith Analytics, via <a href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew Linguistic Datasets</a> © 2022–2024 Biblica, Inc. Both under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Manuscripta supplies the short translations and explanations for the selected words. Compare the interlinear readings of <a href="https://biblehub.com/interlinear/psalms/119-105.htm">Psalm 119:105</a> and <a href="https://biblehub.com/interlinear/daniel/5-27.htm">Daniel 5:27</a>.</p>
         <p><strong>Ask Manuscripta.</strong> The first example quotes Manuscripta’s notes on the <a href="https://www.deadseascrolls.org.il/explore-the-archive/manuscript/11Q5-1?locale=en_US">Great Psalms Scroll</a> (<a href="https://doi.org/10.31743/biban.13825">Biegas, Table 1</a>) and the <a href="https://www.metmuseum.org/art/collection/search/323171">lamp from Lachish</a>. Photograph from The Metropolitan Museum of Art, New York, 34.126.61. Gift of Harris D. and H. Dunscombe Colt, 1934. The Met Open Access, CC0. The lamp illustrates the imagery of the psalm.</p>
         <p>The Daniel example compares the Berean translation with the <a href="https://ebible.org/engDRA/copyright.htm">Douay-Rheims American Edition of 1899</a>, English College, Douai, via eBible.org, public domain. The model also received Wycliffe at 3:92 and Giguet at 3:90.</p>
         <p><strong>Daniel in the furnace.</strong> <a href="https://viewer.cbl.ie/viewer/image/BP_X_f_72/1/LOG_0000/">BP X f.72r</a>, © Chester Beatty Library, Dublin, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. A cropped view and a separate approximate guide are shown here. Open the image to see the full leaf. The names and verse numbers identify the editions compared with the photograph.</p>

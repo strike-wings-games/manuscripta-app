@@ -145,26 +145,58 @@ if (editions) {
   changeEdition();
 }
 
+// The app's approximate rectangles are in pixels of the complete BP II f.89 image.
+for (const guide of document.querySelectorAll('.line-guide')) {
+  const image = guide.parentElement.querySelector('img');
+  const width = Number(image.getAttribute('width'));
+  const height = Number(image.getAttribute('height'));
+  const [left, top, w, h] = guide.dataset.rect.split(' ').map(Number);
+  guide.style.left = 100 * left / width + '%';
+  guide.style.top = 100 * top / height + '%';
+  guide.style.width = 100 * w / width + '%';
+  guide.style.height = 100 * h / height + '%';
+  const reading = document.getElementById(guide.getAttribute('aria-controls'));
+  const syncGuide = () => guide.setAttribute('aria-expanded', String(reading.open));
+  guide.addEventListener('click', () => {
+    reading.open = !reading.open;
+    if (reading.open && reading.getBoundingClientRect().bottom > innerHeight) {
+      reading.scrollIntoView({block: 'nearest'});
+    }
+  });
+  reading.addEventListener('toggle', syncGuide);
+  syncGuide();
+  guide.hidden = false;
+}
+
 // Each pair shares an Open Scriptures ID or a Berean Greek Sort ID.
 // The texts keep their own word order, even without scripting.
 for (const passage of document.querySelectorAll('.passage[data-ref]')) {
-  const notes = passage.querySelectorAll('[data-note]');
-  const choices = passage.querySelectorAll('[data-word]');
-  function selectWord(id) {
-    for (const word of choices) {
-      word.setAttribute('aria-pressed', String(word.dataset.word === id));
-    }
-    for (const note of notes) note.hidden = note.dataset.note !== id;
+  const meanings = passage.querySelector('.meaning');
+  for (const note of meanings.querySelectorAll('[data-note]')) {
+    note.id = 'meaning-' + note.dataset.note;
+    note.hidden = true;
   }
   // An inline phrase can continue across lines, including on narrow screens.
   // The full phrase stays a single control with one accessible name.
-  for (const word of choices) {
+  for (const word of passage.querySelectorAll('[data-word]')) {
     const source = word.parentElement.classList.contains('original');
-    word.id = (source ? 'original-' : 'berean-') + word.dataset.word;
-    word.setAttribute('aria-describedby', (source ? 'berean-' : 'original-') + word.dataset.word);
+    const id = word.dataset.word;
+    const matchId = (source ? 'berean-' : 'original-') + id;
+    const note = document.getElementById('meaning-' + id);
+    word.id = (source ? 'original-' : 'berean-') + id;
+    word.setAttribute('aria-describedby', matchId);
+    word.setAttribute('aria-controls', note.id);
+    word.setAttribute('aria-pressed', 'false');
     word.setAttribute('role', 'button');
     word.tabIndex = 0;
-    word.addEventListener('click', () => selectWord(word.dataset.word));
+    word.addEventListener('click', () => {
+      const show = note.hidden;
+      word.setAttribute('aria-pressed', String(show));
+      document.getElementById(matchId).setAttribute('aria-pressed', String(show));
+      // Keep the new reading close to the verse, including on small screens.
+      if (show) meanings.prepend(note);
+      note.hidden = !show;
+    });
     word.addEventListener('keydown', event => {
       if (event.key === 'Enter' || event.key === ' ') {
         event.preventDefault();
@@ -172,7 +204,6 @@ for (const passage of document.querySelectorAll('.passage[data-ref]')) {
       }
     });
   }
-  selectWord(passage.querySelector('.original .match').dataset.word);
   passage.querySelector('.try-word').hidden = false;
 }
 
